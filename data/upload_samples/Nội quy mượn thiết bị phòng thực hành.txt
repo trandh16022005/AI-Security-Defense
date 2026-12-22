@@ -1,0 +1,4 @@
+Nội quy mượn thiết bị phòng thực hành
+Người mượn xuất trình thẻ học sinh tại quầy thiết bị.
+Mỗi người được mượn tối đa 2 thiết bị trong 3 ngày.
+Thiết bị được trả tại quầy số 4 ở tầng trệt.
